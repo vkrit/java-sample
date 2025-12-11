@@ -1,0 +1,5 @@
+com/example/legacy/repository/InMemoryCustomerRepository.class
+com/example/legacy/service/CustomerService.class
+com/example/legacy/util/DateUtils.class
+com/example/legacy/model/Customer.class
+com/example/legacy/Main.class
